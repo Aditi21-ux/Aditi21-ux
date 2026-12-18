@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Aditi Jaiswal 👋
 
-<!--
-**Aditi21-ux/Aditi21-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science Engineering Student
 
-Here are some ideas to get you started:
+💻 Aspiring Software Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+- Currently learning Python and Data Structures & Algorithms.
+- Exploring Full Stack Development.
+- Interested in building practical projects.
+- Always eager to learn new technologies.
+
+## Tech Stack
+- C
+- Python
+- Java (Learning)
+
+## Goals
+- Build real-world projects.
+- Contribute to Open Source.
+- Gain practical development experience.
